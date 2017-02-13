@@ -8,10 +8,13 @@ sprint02 - v0.2 <br >
 
 #### Backend
 v0.1.1.0 - DB schema (draft) created
+
 v0.1.1.2 - DB schema updated
+
 v0.1.1.3 - nodejs server app created
 
 #### Frontend
 v0.1.1 - landing page created
+
 v0.1.4 - transaction page created
 
