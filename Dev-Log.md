@@ -41,7 +41,7 @@ Welcome to the ProjectJungsan wiki!
 ## sprint03 - v0.3
 
 ### backend
-
+- v0.3.1 - transaction put completed along with get for transaction put
 ### frontend
 - v0.3.3 - history done ckeck (toggle) feature
 
