@@ -37,11 +37,12 @@ Welcome to the ProjectJungsan wiki!
 - add group feature (draft) done
 - group listing in mypage
 - redirection
+
 ## sprint03 - v0.3
 
 ### backend
 
 ### frontend
-
+- v0.3.3 history done ckeck (toggle) feature
 
 
