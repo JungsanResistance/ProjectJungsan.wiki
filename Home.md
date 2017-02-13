@@ -31,7 +31,12 @@ Welcome to the ProjectJungsan wiki!
 ### backend
 
 ### frontend
-
+- login & logout draft done
+- router issue b/w frontend and backend
+- React-Router deployed
+- add group feature (draft) done
+- group listing in mypage
+- redirection
 ## sprint03 - v0.3
 
 ### backend
