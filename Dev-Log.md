@@ -43,6 +43,6 @@ Welcome to the ProjectJungsan wiki!
 ### backend
 
 ### frontend
-- v0.3.3 history done ckeck (toggle) feature
+- v0.3.3 - history done ckeck (toggle) feature
 
 
