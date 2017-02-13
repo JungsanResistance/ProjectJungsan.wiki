@@ -1,1 +1,42 @@
 Welcome to the ProjectJungsan wiki!
+
+#### Let's record our dev log here
+*FYI*: up to spring03, we did not follow this rule, so version is not matching
+
+## sprint01 - v0.1
+
+### backend
+- AWS account created
+- AWE EC2 instance created
+- EC2 instance initialization (hello world)
+- deploy AWS DB (RDS)
+- Basic SQL setup based on our schema
+- POST('/transaction') done
+- GET('/transaction') done
+- SQL data fix
+- GET('/') done
+- GET('/transction') Group member list query done
+- GET('/history') done
+- History feature done
+
+### frontend
+- pokemon review (front-end structure)
+- history page created
+- (draft) landing page based on our schema
+- landing page updated
+- new event creation page created
+
+## sprint02 - v0.2
+
+### backend
+
+### frontend
+
+## sprint03 - v0.3
+
+### backend
+
+### frontend
+
+
+
