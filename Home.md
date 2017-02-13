@@ -1,7 +1,7 @@
 Welcome to the ProjectJungsan wiki!
 
 #### Let's record our dev log here
-*FYI*: up to spring03, we did not follow this rule, so version is not matching
+**FYI**: up to spring03, we did not follow this rule, so version is not matching
 
 ## sprint01 - v0.1
 
