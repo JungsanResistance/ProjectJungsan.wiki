@@ -42,9 +42,10 @@ Welcome to the ProjectJungsan wiki!
 
 ### backend
 - v0.3.1 - transaction put completed along with get for transaction put along with new .put ('/history')
-- v0.3.2 history cost now displayed as +- cost
+- v0.3.2 - history cost now displayed as +- cost
 
 ### frontend
 - v0.3.3 - history done ckeck (toggle) feature
+- v0.3.4 - new Event creation user input error handling done 
 
 
