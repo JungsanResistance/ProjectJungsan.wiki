@@ -46,7 +46,7 @@ Welcome to the ProjectJungsan wiki!
 - v0.3.3 get /history division completed
 
 ### frontend
-- v0.3.3 - history done ckeck (toggle) feature
+- v0.3.0 - history done ckeck (toggle) feature
 - v0.3.4 - new Event creation user input error handling done 
 
 
