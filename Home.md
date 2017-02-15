@@ -60,5 +60,10 @@ Features
 - create a new group & transaction (event)
 - group edit
 - history check done
+- hotfix: group member select bug fixed
 
+## sprint04 - v0.4
 
+### backend
+
+### frontend
