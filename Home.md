@@ -50,14 +50,14 @@ Welcome to the ProjectJungsan wiki!
 - v0.3.0 - history done ckeck (toggle) feature
 - v0.3.4 - new Event creation user input error handling done 
 - v0.3.6 - loaned & debt two separate history tables
-
+- v0.3.7 - fixed history done check put debt & loan
 2017-02-15
 Pull req to Master branch
-v0.3.6 
+v0.3.7 
 Features
 - net mypage transaction
 - create a new group & transaction (event)
 - group edit
-- history check (unable: but will be fixed soon..)
+- history check done
 
 
