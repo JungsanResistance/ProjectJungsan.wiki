@@ -49,5 +49,15 @@ Welcome to the ProjectJungsan wiki!
 ### frontend
 - v0.3.0 - history done ckeck (toggle) feature
 - v0.3.4 - new Event creation user input error handling done 
+- v0.3.6 - loaned & debt two separate history tables
+
+2017-02-15
+Pull req to Master branch
+v0.3.6 
+Features
+- net mypage transaction
+- create a new group & transaction (event)
+- group edit
+- history check (unable: but will be fixed soon..)
 
 
