@@ -45,6 +45,7 @@ Welcome to the ProjectJungsan wiki!
 - v0.3.2 - history cost now displayed as +- cost
 - v0.3.3 get /history division completed
 - v0.3.5 error handling basic done + add admin functions functional
+- v0.3.8 added isadmin to get('/mypage') group list
 
 ### frontend
 - v0.3.0 - history done ckeck (toggle) feature
