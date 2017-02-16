@@ -69,3 +69,4 @@ Features
 
 ### frontend
 - hotfix: group edit fixed
+- hotfix: fixed new transaction duplicate event error handling
