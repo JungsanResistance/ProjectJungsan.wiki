@@ -63,6 +63,7 @@ Features
 - hotfix: group member select bug fixed
 
 ## sprint04 - v0.4
+- hotfix: mypage done (/misc) debugged issue where both sides must have unpaid transaction
 
 ### backend
 
