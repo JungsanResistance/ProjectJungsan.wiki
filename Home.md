@@ -71,3 +71,5 @@ Features
 - hotfix: group edit fixed
 - hotfix: fixed new transaction duplicate event error handling
 - hotfix: new transaction input order error fixed
+- hotfix: pre-member selected bug fixed in editEvent page
+- v0.4.1 - editEvent page created (draft / event edit put has to be finished)
