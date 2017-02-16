@@ -68,3 +68,4 @@ Features
 - hotfix: mypage done (/misc) debugged an issue where both sides must have unpaid transactions among each other
 
 ### frontend
+- hotfix: group edit fixed
