@@ -43,9 +43,9 @@ Welcome to the ProjectJungsan wiki!
 ### backend
 - v0.3.1 - transaction put completed along with get for transaction put along with new .put ('/history')
 - v0.3.2 - history cost now displayed as +- cost
-- v0.3.3 get /history division completed
-- v0.3.5 error handling basic done + add admin functions functional
-- v0.3.8 added isadmin to get('/mypage') group list
+- v0.3.3 - get /history division completed
+- v0.3.5 - error handling basic done + add admin functions functional
+- v0.3.8 - added isadmin to get('/mypage') group list
 
 ### frontend
 - v0.3.0 - history done ckeck (toggle) feature
@@ -66,7 +66,8 @@ Features
 
 ### backend
 - hotfix: mypage done (/misc) debugged an issue where both sides must have unpaid transactions among each other
-- v0.4.2 implemented pending for done between users
+- v0.4.2 - implemented pending for done between users
+- v0.4.3 - pending request for completion of transaction done
 
 ### frontend
 - hotfix: group edit fixed
