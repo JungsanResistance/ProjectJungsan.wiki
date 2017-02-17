@@ -66,6 +66,7 @@ Features
 
 ### backend
 - hotfix: mypage done (/misc) debugged an issue where both sides must have unpaid transactions among each other
+- v0.4.2 implemented pending for done between users
 
 ### frontend
 - hotfix: group edit fixed
