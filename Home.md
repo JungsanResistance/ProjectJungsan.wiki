@@ -78,3 +78,4 @@ Features
 - v0.4.1 - editEvent page created (draft / event edit put has to be finished)
 - v0.4.4 - edit event page done
 - hotfix: add recipient cost & ispaid info
+- v0.4.6 - Done with closeTransaction(mypage, history)
