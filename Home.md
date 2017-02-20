@@ -77,4 +77,4 @@ Features
 - hotfix: pre-member selected bug fixed in editEvent page
 - v0.4.1 - editEvent page created (draft / event edit put has to be finished)
 - v0.4.4 - edit event page done
-- hotfix: member select bug when selecting recipient. bug fixed
+- hotfix: add recipient cost & ispaid info
