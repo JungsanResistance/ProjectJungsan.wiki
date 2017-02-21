@@ -79,3 +79,4 @@ Features
 - v0.4.4 - edit event page done
 - hotfix: add recipient cost & ispaid info
 - v0.4.6 - Done with closeTransaction(mypage, history)
+- v0.4.7 completed newevent Refactoring with manual cost input
