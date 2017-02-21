@@ -84,6 +84,6 @@ Features
 ##sprint05 - v0.5
 
 ##backend
-
+- v0.5.2 Facebook login / email per event
 ##frontend
 - v0.5.1 - add editInfo and design draft(landing, mypage)
