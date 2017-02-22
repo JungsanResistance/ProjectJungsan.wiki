@@ -17,6 +17,7 @@
     "morgan": "~1.7.0",
     "mysql": "^2.13.0",
     "node-ses": "^2.0.3",
+    "passport-facebook": "^2.1.1",
     "react": "^15.3.2",
     "react-dom": "^15.3.2",
     "serve-favicon": "~2.3.0"
