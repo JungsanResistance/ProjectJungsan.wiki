@@ -86,6 +86,8 @@ Features
 
 ##backend
 - v0.5.2 Facebook login / email per event
+- v0.5.6 transaction between people now also updates pending
+
 ##frontend
 - v0.5.1 - add editInfo and design draft(landing, mypage)
 - v0.5.3 - refactored newevent.js (hardcode -> functions) and added show current total input cost
