@@ -88,3 +88,4 @@ Features
 ##frontend
 - v0.5.1 - add editInfo and design draft(landing, mypage)
 - v0.5.3 - refactored newevent.js (hardcode -> functions) and added show current total input cost
+- v0.5.4 - refactored editevent.js and bug fixed
