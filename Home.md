@@ -80,6 +80,7 @@ Features
 - hotfix: add recipient cost & ispaid info
 - v0.4.6 - Done with closeTransaction(mypage, history)
 - v0.4.7 completed newevent Refactoring with manual cost input
+- hotfix: history editButton and editInfoAuth(+mypage design)
 
 ##sprint05 - v0.5
 
