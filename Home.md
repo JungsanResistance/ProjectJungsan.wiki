@@ -95,3 +95,4 @@ Features
 - v0.5.4 - refactored editevent.js and bug fixed
 - v0.5.5 - redirect works for duplicate email address failed
 - v0.5.8 - updated newevent setstate callback (primarily on newrecipient related bug) 
+- v0.5.9 - updated editevent and some bugfix in newevent
