@@ -87,6 +87,7 @@ Features
 ##backend
 - v0.5.2 Facebook login / email per event
 - v0.5.6 transaction between people now also updates pending
+- v0.5.7 unauthorized access to /api redirected
 
 ##frontend
 - v0.5.1 - add editInfo and design draft(landing, mypage)
