@@ -20,6 +20,7 @@
     "passport-facebook": "^2.1.1",
     "react": "^15.3.2",
     "react-dom": "^15.3.2",
+    "react-spinner": "^0.2.6",
     "serve-favicon": "~2.3.0"
   },
   "devDependencies": {
