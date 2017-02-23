@@ -93,4 +93,5 @@ Features
 - v0.5.1 - add editInfo and design draft(landing, mypage)
 - v0.5.3 - refactored newevent.js (hardcode -> functions) and added show current total input cost
 - v0.5.4 - refactored editevent.js and bug fixed
-- v0.5.5 failed redirect works for duplicate email address
+- v0.5.5 - redirect works for duplicate email address failed
+- v0.5.8 - updated newevent setstate callback (primarily on newrecipient related bug) 
