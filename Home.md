@@ -98,9 +98,10 @@ Features
 - v0.5.9 - updated editevent and some bugfix in newevent
 - v0.5.9.1 - grouppage draft waiting for design task
 - v0.5.10 - edit design(mypage, landing, addNewGroup, eventInfo, editEvent, groupPage)
-hotfix: newevent and editevent member ispaid toggle bug fixed
+ hotfix: newevent and editevent member ispaid toggle bug fixed
 - v0.5.11 - react-router applied
 - v0.5.12 - navbar added to all components
 - v0.5.13 - mypage accept/decline value bug fixed & cost roundup applied with + 1000 KRW upper bound deviation in newevent and editevent
  hotfix: removed navbar hardcode from mypage
  hotfix: edit groupPage's function and design
+ hotfix: Final add group checkn error fix
