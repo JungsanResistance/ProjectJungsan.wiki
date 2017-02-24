@@ -98,3 +98,4 @@ Features
 - v0.5.9 - updated editevent and some bugfix in newevent
 - v0.5.9.1 - grouppage draft waiting for design task
 - v0.5.10 - edit design(mypage, landing, addNewGroup, eventInfo, editEvent, groupPage)
+hotfix: newevent and editevent member ispaid toggle bug fixed
