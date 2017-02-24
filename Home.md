@@ -97,3 +97,4 @@ Features
 - v0.5.8 - updated newevent setstate callback (primarily on newrecipient related bug) 
 - v0.5.9 - updated editevent and some bugfix in newevent
 - v0.5.9.1 grouppage draft waiting for design task
+- v0.5.10 edit design(mypage, landing, addNewGroup, eventInfo, editEvent, groupPage)
