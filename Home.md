@@ -100,3 +100,4 @@ Features
 - v0.5.10 - edit design(mypage, landing, addNewGroup, eventInfo, editEvent, groupPage)
 hotfix: newevent and editevent member ispaid toggle bug fixed
 - v0.5.11 - react-router applied
+- v0.5.12 - navbar added to all components
