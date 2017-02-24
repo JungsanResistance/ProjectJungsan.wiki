@@ -102,3 +102,4 @@ hotfix: newevent and editevent member ispaid toggle bug fixed
 - v0.5.11 - react-router applied
 - v0.5.12 - navbar added to all components
 - v0.5.13 - mypage accept/decline value bug fixed & cost roundup applied with + 1000 KRW upper bound deviation in newevent and editevent
+ hotfix: removed navbar hardcode from mypage
