@@ -105,3 +105,4 @@ Features
  hotfix: removed navbar hardcode from mypage
  hotfix: edit groupPage's function and design
  hotfix: Final add group checkn error fix
+ hotfix: groupedit form classname bug fixed
