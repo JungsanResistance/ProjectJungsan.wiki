@@ -106,3 +106,4 @@ Features
  hotfix: edit groupPage's function and design
  hotfix: Final add group checkn error fix
  hotfix: groupedit form classname bug fixed
+ hotfix: groupedit member delete bug fixed and editevent nothing changes fixed
