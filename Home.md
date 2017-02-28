@@ -107,3 +107,4 @@ Features
  hotfix: Final add group checkn error fix
  hotfix: groupedit form classname bug fixed
  hotfix: groupedit member delete bug fixed and editevent nothing changes fixed
+- v0.5.14 - newevent the total cost less than 1,000 KRW is not allowed
