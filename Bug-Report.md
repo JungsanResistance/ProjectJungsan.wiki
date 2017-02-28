@@ -7,7 +7,7 @@ or
 
 20170228
 
-- [ ] In groupedit, submit fails with 401 response after adding members
+- [X] In groupedit, submit fails with 401 response after adding members
 
 20170228
 
