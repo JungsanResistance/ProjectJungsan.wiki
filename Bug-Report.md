@@ -3,7 +3,7 @@
 please include checkbox with your report
 - [ ]
 or
-- [X] this done checkbox seems not working.....TT
+- [X] 
 
 20170228
 
