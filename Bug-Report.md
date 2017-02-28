@@ -2,7 +2,7 @@
 
 20170228
 
-[] In groupedit, submit fails with 401 response after adding members
+[x] In groupedit, submit fails with 401 response after adding members
 
 20170228
 
