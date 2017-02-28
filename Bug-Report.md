@@ -1,5 +1,10 @@
 # You can report bugs here
 
+please include checkbox with your report
+- [ ]
+or
+- [x]
+
 20170228
 
 - [ ] In groupedit, submit fails with 401 response after adding members
